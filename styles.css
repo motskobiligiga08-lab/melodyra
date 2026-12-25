@@ -1631,3 +1631,32 @@ footer a:hover {
   }
 }
 
+
+/* MELODYRA — MOBILE NAVIGATION FIX */
+@media (max-width: 720px) {
+  .sidebar {
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 5px;
+  }
+
+  .sidebar .brand {
+    flex: 0 0 100%;
+    margin-bottom: 12px;
+  }
+
+  .sidebar .nav {
+    flex: 0 0 auto;
+    margin: 0;
+    padding: 9px 11px;
+    font-size: 11px;
+  }
+
+  .sidebar .side-label,
+  .sidebar .sidebar-bottom {
+    display: none;
+  }
+}
+
+
