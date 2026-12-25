@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Melodyra — discover music, enjoy free previews, and download tracks with a membership.">
+<title>Melodyra — Music for every moment</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="app-shell">
+  <aside class="sidebar">
+    <a class="brand" href="#"><span class="brand-mark">m</span><span>melodyra</span></a>
+    <div class="side-label">LIBRARY</div>
+    <a class="nav active" href="#discover"><span>⌂</span> Discover</a>
+    <a class="nav" href="#charts"><span>↗</span> Charts</a>
+    <a class="nav" href="#new"><span>✦</span> New releases</a>
+    <a class="nav" href="#genres"><span>◈</span> Genres</a>
+    <div class="side-label spaced">YOUR MUSIC</div>
+    <a class="nav" href="#favorites"><span>♡</span> Favorites</a>
+    <a class="nav" href="#downloads"><span>⇩</span> Downloads</a>
+    <div class="sidebar-bottom">
+      <div class="mini-note"><span class="note-icon">♫</span><div><b>Your sound, your world.</b><small>Music without borders.</small></div></div>
+      <button class="upgrade-small" onclick="document.querySelector('#plans').scrollIntoView({behavior:'smooth'})">Explore Premium <span>→</span></button>
+      <div class="side-foot">© 2026 Melodyra</div>
+    </div>
+  </aside>
+
+  <main class="main">
+    <header class="topbar">
+      <div class="crumb">Music <span>/</span> Discover</div>
+      <label class="search"><span>⌕</span><input id="search" placeholder="Search songs, artists, albums..." aria-label="Search music"><kbd>⌘ K</kbd></label>
+      <div class="top-actions"><button class="icon-btn" aria-label="Notifications">♧</button><button class="profile">G</button></div>
+    </header>
+
+    <section class="hero" id="discover">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="live-dot"></span> YOUR GLOBAL MUSIC LIBRARY</div>
+        <h1>Find your<br><em>next favorite</em><br>sound.</h1>
+        <p>Explore independent music from around the world. Enjoy a free preview, then download the tracks you love.</p>
+        <div class="hero-buttons"><a class="primary-btn" href="#new">Explore music <span>↗</span></a><a class="text-btn" href="#plans">See membership</a></div>
+        <div class="hero-meta"><span>✦ Curated discoveries</span><span>◉ 30-second previews</span><span>↓ Licensed downloads</span></div>
+      </div>
+      <div class="hero-art">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="vinyl"><div class="vinyl-center"><span>m</span></div></div>
+        <div class="floating-card card-top"><span class="equalizer">▂▅▃▇▅</span><div><b>New frequencies</b><small>Discover something different</small></div></div>
+        <div class="floating-card card-bottom"><span class="spark">✦</span><div><b>Made for music lovers</b><small>One world. Endless sounds.</small></div></div>
+      </div>
+    </section>
+
+    <section class="section" id="new">
+      <div class="section-head"><div><div class="eyebrow muted">HANDPICKED FOR YOU</div><h2>Featured sounds</h2></div><a href="#catalog" class="see-all">View all <span>→</span></a></div>
+      <div class="album-grid" id="catalog">
+        <article class="album-card" data-search="midnight drive nova lane electronic chill">
+          <div class="cover cover-a"><span class="cover-kicker">VOL. 01</span><strong>MID<br>NIGHT</strong><i>DRIVE</i><button class="play-cover" data-preview="0" aria-label="Play preview">▶</button></div>
+          <div class="track-title"><b>Midnight Drive</b><span>Nova Lane</span></div><div class="track-meta"><span>Electronic · Chill</span><span>0:30 preview</span></div>
+          <div class="track-actions"><button class="preview-btn" data-preview="0">▶ Preview</button><button class="download-btn" data-track="Midnight Drive">↓ Download</button></div>
+        </article>
+        <article class="album-card" data-search="golden hour elio rose indie pop">
+          <div class="cover cover-b"><span class="cover-kicker">SUNSET SESSIONS</span><strong>GOLDEN<br>HOUR</strong><i>ELIO ROSE</i><button class="play-cover" data-preview="1" aria-label="Play preview">▶</button></div>
+          <div class="track-title"><b>Golden Hour</b><span>Elio Rose</span></div><div class="track-meta"><span>Indie · Pop</span><span>0:30 preview</span></div>
+          <div class="track-actions"><button class="preview-btn" data-preview="1">▶ Preview</button><button class="download-btn" data-track="Golden Hour">↓ Download</button></div>
+        </article>
+        <article class="album-card" data-search="blue horizon atlas bloom ambient">
+          <div class="cover cover-c"><span class="cover-kicker">ATMOSPHERES</span><strong>BLUE<br>HORIZON</strong><i>ATLAS BLOOM</i><button class="play-cover" data-preview="2" aria-label="Play preview">▶</button></div>
+          <div class="track-title"><b>Blue Horizon</b><span>Atlas Bloom</span></div><div class="track-meta"><span>Ambient · Focus</span><span>0:30 preview</span></div>
+          <div class="track-actions"><button class="preview-btn" data-preview="2">▶ Preview</button><button class="download-btn" data-track="Blue Horizon">↓ Download</button></div>
+        </article>
+        <article class="album-card" data-search="afterglow kai winters soul rnb">
+          <div class="cover cover-d"><span class="cover-kicker">LATE NIGHT</span><strong>AFTER<br>GLOW</strong><i>KAI WINTERS</i><button class="play-cover" data-preview="3" aria-label="Play preview">▶</button></div>
+          <div class="track-title"><b>Afterglow</b><span>Kai Winters</span></div><div class="track-meta"><span>Soul · R&amp;B</span><span>0:30 preview</span></div>
+          <div class="track-actions"><button class="preview-btn" data-preview="3">▶ Preview</button><button class="download-btn" data-track="Afterglow">↓ Download</button></div>
+        </article>
+      </div>
+      <p id="empty" class="empty hidden">No tracks match your search. Try another title or artist.</p>
+    </section>
+
+    <section class="membership" id="plans">
+      <div><div class="eyebrow">TAKE YOUR MUSIC WITH YOU</div><h2>Love the preview?<br><em>Keep the song.</em></h2><p>Free short previews for everyone. Unlock full downloads and build your personal music library with Melodyra Plus.</p></div>
+      <div class="plan-card"><div class="plan-top"><span>MELODYRA PLUS</span><span class="popular">MEMBERSHIP</span></div><div class="price">$4.99 <small>/ month</small></div><ul><li>Full-length licensed downloads</li><li>High-quality audio files</li><li>Your personal download library</li><li>Cancel anytime</li></ul><button class="subscribe-btn" id="subscribe">Get Plus membership <span>→</span></button><small class="plan-foot">Pricing proposal · Payment setup required before launch</small></div>
+    </section>
+
+    <section class="bottom-info" id="genres"><div><span class="info-icon">◎</span><b>Music from everywhere</b><small>Discover independent artists across borders.</small></div><div><span class="info-icon">♫</span><b>Listen before you love</b><small>Preview a short original melody for free.</small></div><div><span class="info-icon">♢</span><b>Artists come first</b><small>Downloads are available only with the right permissions.</small></div></section>
+    <footer><span>© 2026 Melodyra. All rights reserved.</span><div><a href="#">Licensing</a><a href="#">Terms</a><a href="#">Privacy</a><a href="mailto:hello@melodyra.example">Contact</a></div></footer>
+  </main>
+</div>
+
+<div class="player-bar">
+  <div class="now-playing"><div class="tiny-cover">♫</div><div><b id="now-title">Choose a preview</b><small id="now-artist">Melodyra discovery</small></div></div>
+  <div class="player-center"><button id="player-play" aria-label="Play or stop">▶</button><div class="progress-wrap"><span id="elapsed">0:00</span><div class="progress"><i id="progress"></i></div><span>0:30</span></div></div>
+  <div class="player-right"><span class="preview-tag">FREE PREVIEW</span><span class="volume">◖)))</span></div>
+</div>
+<div class="toast" id="toast" role="status"></div>
+<script src="app.js"></script>
+</body>
+</html>
