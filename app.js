@@ -195,9 +195,6 @@ function setAuthMode(signup){
     ?'Already have an account? <button id="auth-toggle" type="button">Sign in</button>'
     :'Don\'t have an account? <button id="auth-toggle" type="button">Create account</button>';
 
-  $("#auth-toggle").addEventListener("click",()=>{
-    setAuthMode(!isSignUp);
-  });
 
   showAuthMessage("");
 }
